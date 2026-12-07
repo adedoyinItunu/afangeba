@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afang and Eba</title>
+<meta name="claude:search" content="A cute illustrated one-page food guide to afang soup and eba from southern Nigeria, made for an office cultural day. It explains what the dishes are, what goes into them, how to eat eba with your hands step by step, and lists allergens. Bright palm-oil orange, leafy green and garri yellow with a smiling eba character.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, playful, proud, a friend handing you a plate
+   IDEA: a cheerful food-stall menu card from a Calabar buka
+   PICTURE: a big green bowl of afang beside a smiling dome of eba
+   COLOUR+TYPE: garri yellow ground, afang green, palm-oil orange; Fredoka + Nunito
+   LAYOUT: hero scene, story cards, how-to-eat strip, allergen board, footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff3c4,#1d1a10);--ink:light-dark(#2a1d0e,#fbefd2);
+--green:light-dark(#2f7a3a,#6cc47a);--deep:light-dark(#1d5228,#12301a);
+--orange:light-dark(#e2521d,#ff8a52);--card:light-dark(#fffdf4,#2a2617);
+--soft:light-dark(#ffe58a,#3a3318);--mute:light-dark(#6b5634,#cdbb92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:14px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);background:var(--deep);color:#fff6d8}
+.nav b{font-family:Fredoka,sans-serif;font-size:20px}
+.nav div{display:flex;flex-wrap:wrap;gap:4px 16px}
+.nav a{color:#fff6d8;text-decoration:none;font-weight:700;font-size:15px;padding:8px 0}
+.nav a:hover,.nav a:focus-visible{color:#ffd24a;outline:none;text-decoration:underline}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,76px);color:var(--deep)}
+:root[data-theme=dark] .hero h1{color:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1{color:var(--green)}}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:19px;max-width:34em}
+.tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px;margin-bottom:16px}
+.scene{width:100%;height:auto;display:block}
+.bob{animation:bob 2.6s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scene{max-width:520px;margin:0 auto}}
+</style>
+<nav class="nav"><b>Afang &amp; Eba</b><div><a href="#meet">Meet the food</a><a href="#inside">What’s inside</a><a href="#serve">Serve yourself</a><a href="#eat">How to eat</a><a href="#allergens">Allergens</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+<div>
+<span class="tag">Cultural day special</span>
+<h1>Hello, <span>afang</span> &amp; eba!</h1>
+<p>A rich, leafy green soup from southern Nigeria, served with a soft, warm ball of eba. You pinch, you scoop, you smile. Come grab a plate! Here’s everything you need to know.</p>
+</div>
+<svg class="scene" viewBox="0 0 560 420" role="img" aria-label="A green bowl of afang soup next to a smiling mound of yellow eba on a plate">
+<defs>
+<radialGradient id="soup" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#4f9a3f"/><stop offset="1" stop-color="#245b22"/></radialGradient>
+<radialGradient id="eba" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#fff1a8"/><stop offset=".6" stop-color="#ffd54a"/><stop offset="1" stop-color="#e9ad1c"/></radialGradient>
+<linearGradient id="bowl" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f26a2e"/><stop offset="1" stop-color="#b8370e"/></linearGradient>
+<g id="leaf"><path d="M0 0c10-14 30-14 38 0-8 12-28 12-38 0z" fill="#3e8f3a"/><path d="M2 0h34" stroke="#8fd16b" stroke-width="1.5"/></g>
+</defs>
+<ellipse cx="290" cy="380" rx="260" ry="26" fill="#000" opacity=".12"/>
+<!-- table mat -->
+<rect x="30" y="300" width="500" height="70" rx="35" fill="#2f7a3a"/>
+<path d="M60 335h440" stroke="#ffd54a" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round"/>
+<!-- bowl -->
+<g>
+<ellipse cx="200" cy="215" rx="160" ry="44" fill="#7a2408"/>
+<path d="M40 215c0 95 70 125 160 125s160-30 160-125z" fill="url(#bowl)"/>
+<path d="M70 250c30 40 160 52 260 0" stroke="#ffb07a" stroke-width="5" fill="none" opacity=".6" stroke-linecap="round"/>
+<ellipse cx="200" cy="215" rx="148" ry="38" fill="url(#soup)"/>
+<!-- palm oil glints -->
+<ellipse cx="140" cy="210" rx="26" ry="7" fill="#f08a1c" opacity=".75"/>
+<ellipse cx="250" cy="224" rx="20" ry="6" fill="#f08a1c" opacity=".7"/>
+<ellipse cx="300" cy="206" rx="14" ry="4" fill="#ffb43a" opacity=".7"/>
+<!-- meat chunks -->
+<rect x="170" y="196" width="30" height="20" rx="7" fill="#7b3f1d"/><rect x="174" y="198" width="22" height="6" rx="3" fill="#a55a2c"/>
+<rect x="222" y="200" width="26" height="18" rx="6" fill="#6d3517"/>
+<!-- periwinkle -->
+<g transform="translate(110 222)"><circle r="9" fill="#3b2a1f"/><path d="M0 0a4 4 0 1 1 4 4a7 7 0 1 1-8-7" stroke="#b9967a" stroke-width="1.6" fill="none"/></g>
+<g transform="translate(285 230)"><circle r="8" fill="#3b2a1f"/><path d="M0 0a3 3 0 1 1 3 3a6 6 0 1 1-7-6" stroke="#b9967a" stroke-width="1.5" fill="none"/></g>
+<use href="#leaf" transform="translate(70 200) rotate(-12)"/>
+<use href="#leaf" transform="translate(300 186) rotate(18) scale(.8)"/>
+<use href="#leaf" transform="translate(200 236) rotate(-4) scale(.7)"/>
+<!-- steam -->
+<g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7">
+<path d="M150 160c-14-18 14-26 0-46"/><path d="M200 150c-14-18 14-26 0-46"/><path d="M250 160c-14-18 14-26 0-46"/></g>
+</g>
+<!-- eba plate -->
+<ellipse cx="440" cy="320" rx="100" ry="26" fill="#fffdf4" stroke="#e8d9b0" stroke-width="3"/>
+<g class="bob">
+<path d="M362 318c0-70 36-112 78-112s78 42 78 112z" fill="url(#eba)"/>
+<ellipse cx="410" cy="240" rx="16" ry="9" fill="#fff" opacity=".55" transform="rotate(-30 410 240)"/>
+<circle cx="422" cy="272" r="6" fill="#2a1d0e"/><circle cx="460" cy="272" r="6" fill="#2a1d0e"/>
+<circle cx="424" cy="270" r="2" fill="#fff"/><circle cx="462" cy="270" r="2" fill="#fff"/>
+<ellipse cx="410" cy="290" rx="10" ry="6" fill="#ff8a6a" opacity=".6"/><ellipse cx="474" cy="290" rx="10" ry="6" fill="#ff8a6a" opacity=".6"/>
+<path d="M432 290q9 10 18 0" stroke="#2a1d0e" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<!-- labels -->
+<g font-family="Fredoka,sans-serif" font-size="20" font-weight="600">
+<rect x="36" y="22" width="96" height="36" rx="18" fill="#fffdf4"/><text x="84" y="47" text-anchor="middle" fill="#1d5228">afang</text>
+<path d="M84 58q10 30 40 56" stroke="#1d5228" stroke-width="3" fill="none" stroke-dasharray="4 6"/>
+<rect x="420" y="130" width="76" height="36" rx="18" fill="#fffdf4"/><text x="458" y="155" text-anchor="middle" fill="#b8370e">eba</text>
+</g>
+</svg>
+</div></header>
+
+<style>
+.meet{background:var(--deep);color:#fff6d8}
+.meet .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.meet article{background:rgba(255,255,255,.07);border-radius:28px;padding:26px}
+.meet h3{font-size:30px;color:#ffd54a;margin-bottom:8px}
+.meet p{margin:0 0 10px}
+.say{font-size:15px;color:#cfe8c4;font-weight:700}
+@media(max-width:700px){.meet .grid{grid-template-columns:1fr}}
+</style>
+<section class="band meet" id="meet"><div class="wrap">
+<h2>Meet the food</h2>
+<div class="grid">
+<article>
+<h3>Afang soup</h3>
+<p class="say">Say it: ah-FAHNG</p>
+<p>Afang comes from the Efik and Ibibio people of Cross River and Akwa Ibom States in south-south Nigeria. It’s a celebration soup for weddings, Christmas, Sunday lunch.</p>
+<p>It’s made with two greens: shredded afang leaves (a slightly chewy wild vine leaf, also called okazi) and lots of soft waterleaf. Palm oil, meat, fish and crayfish turn it into something deep, savoury and a little smoky.</p>
+</article>
+<article>
+<h3>Eba</h3>
+<p class="say">Say it: EH-bah</p>
+<p>Eba is made from garri: cassava root that’s been grated, fermented and toasted into little crunchy grains. Stir garri into hot water and it becomes a smooth, stretchy dough.</p>
+<p>In Nigeria it’s called a “swallow”: a soft, mild partner whose whole job is to carry soup to your mouth. Think of it like bread for dipping, but squishier.</p>
+</article>
+</div>
+</div></section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:18px 0 0}
+.chips li{background:var(--card);border-radius:20px;padding:14px 18px;box-shadow:0 3px 0 var(--soft);flex:1 1 220px}
+.chips b{display:block;font-family:Fredoka,sans-serif;font-size:20px;color:var(--green)}
+.chips span{font-size:15px;color:var(--mute)}
+.inside p.lead{max-width:44em;margin:0}
+.chips li.eba b{color:var(--orange)}
+</style>
+<section class="band inside" id="inside"><div class="wrap">
+<h2>What’s inside</h2>
+<p class="lead">Everyone’s afang is a little different. This is what went into today’s pot.</p>
+<ul class="chips">
+<li><b>Afang leaves</b><span>Shredded wild vine greens</span></li>
+<li><b>Waterleaf</b><span>Soft, juicy greens (sometimes spinach)</span></li>
+<li><b>Palm oil</b><span>Gives the rich orange glow</span></li>
+<li><b>Beef, tripe &amp; cow skin</b><span>Meaty and chewy bits</span></li>
+<li><b>Stockfish &amp; dried fish</b><span>Smoky, savoury depth</span></li>
+<li><b>Ground crayfish</b><span>Dried shrimp, for umami</span></li>
+<li><b>Periwinkles</b><span>Tiny sea snails, a classic</span></li>
+<li><b>Scotch bonnet &amp; onion</b><span>Warm heat, mild-to-medium</span></li>
+<li><b>Stock cubes &amp; salt</b><span>Seasoning</span></li>
+<li class="eba"><b>Eba: garri + hot water</b><span>That’s it, just cassava</span></li>
+</ul>
+</div></section>
+
+<style>
+.serve .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:18px 0 0}
+.serve li{background:var(--card);border-radius:24px;padding:20px;border:3px dashed var(--green)}
+.serve h3{font-size:21px;color:var(--orange);margin-bottom:6px}
+.serve li p{margin:0;font-size:16px}
+@media(max-width:860px){.serve .row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.serve .row{grid-template-columns:1fr}}
+</style>
+<section class="band serve" id="serve"><div class="wrap">
+<h2>How to serve yourself</h2>
+<p style="margin:0;max-width:46em">One pot, lots of people, so small tasting portions please! Everyone gets a chance, and you can always come back for more.</p>
+<ul class="row">
+<li><h3>Clean hands</h3><p>Wash your hands or grab a wet wipe first. Today we eat the traditional way: no spoons needed!</p></li>
+<li><h3>Grab a cup</h3><p>Take one cup and get a small ladle of soup, about half a cup. Please don’t dip anything into the big pot.</p></li>
+<li><h3>Pick up an eba ball</h3><p>Take one wrapped ball of eba. Unwrap it, and pop the wrapper in the bin.</p></li>
+<li><h3>Find a spot and dig in</h3><p>Hold your cup in your left hand and eat with your right, using the steps below. Napkins are on the table.</p></li>
+</ul>
+</div></section>
+
+<style>
+.eat{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:20px 0 0;counter-reset:s}
+.steps li{background:var(--card);border-radius:26px;padding:22px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;font:700 22px Fredoka,sans-serif;margin-bottom:10px}
+.steps h3{font-size:22px;margin-bottom:6px;color:var(--green)}
+.steps p{margin:0;font-size:16px}
+.tip{margin-top:22px;background:var(--deep);color:#fff6d8;border-radius:22px;padding:18px 22px;max-width:62em}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band eat" id="eat"><div class="wrap">
+<h2>How to eat it (the fun way)</h2>
+<p style="margin:0;max-width:44em">Hands are traditional and honestly the best way. No spoons today, so this is your chance to try it the proper way. Don’t worry, it’s easier than it looks!</p>
+<ol class="steps">
+<li><h3>Wash your hands</h3><p>Eba is hand food. Clean hands, and you’re ready.</p></li>
+<li><h3>Use your right hand</h3><p>In Nigerian tradition you eat with your right hand. The left one can hold your drink.</p></li>
+<li><h3>Pinch a small piece</h3><p>Tear off a bite-size bit of eba with your fingertips, about the size of a big grape.</p></li>
+<li><h3>Roll it into a ball</h3><p>Roll it gently in your palm or fingers until it’s smooth and round.</p></li>
+<li><h3>Make a little dent</h3><p>Press your thumb into the ball to make a tiny scoop. This is the secret move.</p></li>
+<li><h3>Scoop, eat, repeat</h3><p>Dip into the soup, scoop up leaves and a bit of meat, and pop it in. Many people swallow eba without much chewing, but chewing is totally fine!</p></li>
+</ol>
+<p class="tip"><b>Little tips:</b> keep your fingers below the knuckles out of the soup, save the meat and fish for last if you like (that’s the treat), and dip the eba in your bowl, don’t drown it.</p>
+</div></section>
+
+<style>
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:18px}
+.al{background:var(--card);border-radius:18px;padding:14px 16px;border:3px solid transparent;display:flex;flex-direction:column;gap:4px}
+.al b{font-family:Fredoka,sans-serif;font-size:19px}
+.al small{font-size:14px;color:var(--mute);line-height:1.4}
+.badge{align-self:flex-start;font-weight:800;font-size:13px;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.yes{border-color:var(--orange)}.yes .badge{background:var(--orange);color:#fff}
+.maybe{border-color:#e9ad1c}.maybe .badge{background:#ffd54a;color:#2a1d0e}
+.no .badge{background:var(--green);color:#fff}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.notes div{background:var(--soft);border-radius:18px;padding:16px}
+.notes b{font-family:Fredoka,sans-serif;font-size:18px;display:block}
+@media(max-width:760px){.notes{grid-template-columns:1fr}}
+</style>
+<section class="band" id="allergens"><div class="wrap">
+<h2>Allergen board</h2>
+<p style="margin:0;max-width:46em">Checked against the 14 allergens listed under EU/Irish food law. Eba on its own contains none of them. If you have a serious allergy, please ask Itunu before you dig in.</p>
+<div class="board" id="board"></div>
+<div class="notes">
+<div><b>Not vegetarian</b>Contains beef, tripe (cow stomach) and cow skin, plus fish and seafood. No pork.</div>
+<div><b>A bit spicy</b>Scotch bonnet pepper gives gentle-to-medium heat.</div>
+<div><b>Gluten-free swallow</b>Eba is pure cassava, so it’s naturally gluten-free. Only the soup’s stock cubes may contain gluten.</div>
+</div>
+</div></section>
+
+<style>
+.foot{background:var(--deep);color:#fff6d8;text-align:center}
+.foot p{margin:0 auto;max-width:40em}
+.foot h2{color:#ffd54a}
+</style>
+<footer class="band foot">
+<h2>Ẹ ṣé! Thank you, and enjoy!</h2>
+<p>Cooked with love by Itunu for cultural day. Questions about the food, or seconds? Come find me.</p>
+</footer>
+
+<script>
+{
+const A=[
+["Fish","yes","Stockfish and dried fish"],
+["Crustaceans","yes","Ground crayfish (dried shrimp)"],
+["Molluscs","yes","Periwinkles (sea snails)"],
+["Gluten (wheat)","maybe","Possible in stock cubes"],
+["Soy","maybe","Possible in stock cubes"],
+["Celery","maybe","Possible in stock cubes"],
+["Milk","no","Not in this recipe"],
+["Eggs","no","Not in this recipe"],
+["Peanuts","no","Not in this recipe"],
+["Tree nuts","no","Not in this recipe"],
+["Sesame","no","Not in this recipe"],
+["Mustard","no","Not in this recipe"],
+["Lupin","no","Not in this recipe"],
+["Sulphites","no","Not in this recipe"]];
+const L={yes:"Contains",maybe:"Check label",no:"Free from"};
+document.getElementById('board').innerHTML=A.map(([n,s,d])=>`<div class="al ${s}"><span class="badge">${L[s]}</span><b>${n}</b><small>${d}</small></div>`).join('');
+}
+</script>
+</body>
+</html>
